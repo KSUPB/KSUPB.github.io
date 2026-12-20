@@ -1,0 +1,32 @@
+Website Kim Alina Schulz – Dateien zum Hochladen
+
+Inhalt dieses Ordners:
+  index.html                         Startseite
+  research.html                      Research-Seite
+  impressum.html, datenschutz.html   Rechtliche Seiten
+  Academic_CV_Kim_Alina_Schulz.pdf   CV (Download-Button)
+  fonts/                             Schriften (lokal, kein Google Fonts)
+
+Vor dem Hochladen:
+  1. Dein Foto in diesen Ordner legen und genau so benennen:
+     Kim Alina Schulz Neu.jpg
+     (Falls es eine .png- oder .jpeg-Datei ist, umbenennen/konvertieren oder
+      in index.html "Neu.jpg" durch die richtige Endung ersetzen.)
+
+Veröffentlichen mit GitHub Pages (Konto: KSUPB):
+  2. Auf github.com ein neues Repository anlegen: Name KSUPB.github.io, Public.
+  3. Add file > Upload files: den INHALT dieses Ordners hineinziehen
+     (index.html muss ganz oben liegen, nicht in einem Unterordner).
+     Commit changes.
+  4. Settings > Pages: Source "Deploy from a branch", Branch "main", Ordner "/ (root)".
+     Nach 1-2 Minuten ist die Seite unter https://ksupb.github.io erreichbar.
+  5. Eigene Domain: erst unter Profil-Settings > Pages die Domain verifizieren,
+     dann im Repository unter Settings > Pages > Custom domain eintragen und
+     beim Domain-Anbieter die DNS-Einträge setzen:
+       A    @    185.199.108.153
+       A    @    185.199.109.153
+       A    @    185.199.110.153
+       A    @    185.199.111.153
+       CNAME www KSUPB.github.io
+     Alte Einträge (z. B. von Google Sites, ghs.googlehosted.com) entfernen.
+  6. Sobald die Domain funktioniert: "Enforce HTTPS" aktivieren.
